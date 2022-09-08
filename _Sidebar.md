@@ -7,3 +7,4 @@
 * [Manabe氏自宅訪問の顛末](https://github.com/dustbox-0101/tama4nak/wiki/Manabe%E6%B0%8F%E8%87%AA%E5%AE%85%E8%A8%AA%E5%95%8F%E3%81%AE%E9%A1%9B%E6%9C%AB)
 * [発言集](https://github.com/dustbox-0101/tama4nak/wiki/%E7%99%BA%E8%A8%80%E9%9B%86)
 * [スレ内で目立つ方々](https://github.com/dustbox-0101/tama4nak/wiki/%E3%82%B9%E3%83%AC%E5%86%85%E3%81%A7%E7%9B%AE%E7%AB%8B%E3%81%A4%E6%96%B9%E3%80%85)
+* [人生トレパクおじさん](https://github.com/dustbox-0101/tama4nak/wiki/%E4%BA%BA%E7%94%9F%E3%83%88%E3%83%AC%E3%83%91%E3%82%AF%E3%81%8A%E3%81%98%E3%81%95%E3%82%93)
