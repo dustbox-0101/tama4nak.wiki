@@ -3,7 +3,7 @@ Welcome to the tama4nak wiki!
 # 注意
 
 * 監視スレテンプレートのまとめWikiです。
-* 本来の有志Wikiは [こちらのESGwiki（現在サーバダウン中）](https://esgwiki.org/wiki/%E5%80%9F%E9%87%91%E7%8E%89)です。
+* 本来の有志Wikiは [こちらのESGwiki（ドメイン切れ）](https://esgwiki.org/wiki/%E5%80%9F%E9%87%91%E7%8E%89)です。
 
 ---
 ---
