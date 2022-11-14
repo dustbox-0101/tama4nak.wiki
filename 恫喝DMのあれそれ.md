@@ -1,0 +1,71 @@
+# 事の始まり
+
+> **えりぞ** @erizomu  
+> 借金玉さんDMで「お子さんの写真」「本気で殺す気でしたよ」ってのも大したもんだ。「興信所」ねえ。『発達障害サバイバルガイド』とか『発達障害の僕が「食える人」に変わった すごい仕事術』とかにもこういうライフハック書いてんの？  
+> 午後7:11 · 2022年11月13日·Twitter Web App  
+> https://twitter.com/erizomu/status/1591735611740024833
+
+> **えりぞ** @erizomu  
+> 借金玉さん、「裁判やるより殺す方が安い」ってのはマジなんですかね。どういうことなんですかね。  
+> 午後7:59 · 2022年11月13日·Twitter for iPhone  
+> https://twitter.com/erizomu/status/1591747614281990145
+
+https://i.imgur.com/WhYaXge.jpeg
+
+https://i.imgur.com/djqht3T.jpeg
+
+https://i.imgur.com/fCnMXLH.jpeg
+
+
+# 当事者の証言
+
+> **ほのぼのさん** @2003Zgf  
+> えりそさんが出されたこのDM、これは2021年3月にいわんこさんに送られたdmで、なんで僕が借金玉さんに子供まで殺すと言われるほど恨まれたのか全く心当たりがないのよ、、「作家じゃなくてライターじゃん」と言って怒られた程度で、大して揉めた記憶もなかったので。。  
+> 午後8:28 · 2022年11月13日·Twitter for iPhone  
+> https://twitter.com/2003Zgf/status/1591754958634094593
+
+> **いわんこくん** @otaku_dead4545  
+> 当時ぼくが借金玉氏とやりとりしてたころのDMです。他人のDMをシェアするのは個人的にはよくないと知っていますが、流石にこの内容だけにご本人にシェアしました。関係者で協議して「全員が合意すれば表に出そう」という話になりまして、えりぞさん宛のスラップ訴訟にて関係者全員が合意した流れです。  
+> 午後8:37 · 2022年11月13日·Twitter for iPhone  
+> https://twitter.com/otaku_dead4545/status/1591757207619907587
+
+---
+
+> **ほのぼのさん** @2003Zgf  
+> 僕が神戸大の教授の件で借金玉さんと揉めた後にいわんこさんからこのdmが回ってきて、「やばいので気をつけてください」ときた半年後に、借金玉さんから以下のdmがきたんよな。。
+そりゃ多少はビビるでしょ。。  
+> 午後8:39 · 2022年11月13日·Twitter for iPhone  
+> https://twitter.com/2003Zgf/status/1591757638152650753
+
+https://i.imgur.com/Uq2VBKs.jpeg
+
+> **ほのぼのさん** @2003Zgf  
+> ちなみにこれらの恫喝DMについて本人に問い詰めたところのログが残ってるんだけど一部公開しとくね、、捏造だって言い出しそうだからさ。。  
+> 午後9:52 · 2022年11月13日·Twitter for iPhone  
+> https://twitter.com/2003Zgf/status/1591776069761531905
+
+https://i.imgur.com/TloAjaE.jpeg
+
+
+# 過去の余罪
+
+> **複素 数太郎** @Fukuso_Sutaro  
+> そういえば僕も3年ほど前知人伝いにこんなもの送られて警察に相談していたことがありましたね……何かあったらすぐ呼んでくれと言われたけど何もなくてよかった……(隠してる部分は名前と勤め先で、「ほわせぷ」はイスラム国戦闘員になろうとしていた危険人物)
+> 午前10:11 · 2022年11月14日·Twitter for iPhone  
+> https://twitter.com/Fukuso_Sutaro/status/1591962091279519746
+
+https://i.imgur.com/mCPDCsG.jpeg
+
+https://i.imgur.com/KLNb4UB.jpeg
+
+> **いつもご機嫌なイッヌ** @good_mood_doggo  
+> 返信先: @Fukuso_Sutaro さん  
+> 名前までならサイン入り書籍ということで「〜さんへ」みたいなニュアンスでわからなくもないんですが（それにしたってTwitterで揉めた相手のリアルネームを書いてくるのは少し怖いですが）、職場まで記載されているのやばいですね。。
+> 午後1:02 · 2022年11月14日·Twitter Web App  
+> https://twitter.com/good_mood_doggo/status/1592004962724499457
+
+> **複素 数太郎** @Fukuso_Sutaro  
+> 返信先: @good_mood_doggo さん  
+> 僕から教えてませんし、とにかく恐怖ですよ  
+> 午後1:04 · 2022年11月14日·Twitter for iPhone  
+> https://twitter.com/Fukuso_Sutaro/status/1592005637252292608
