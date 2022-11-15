@@ -46,6 +46,22 @@ https://i.imgur.com/Uq2VBKs.jpeg
 
 https://i.imgur.com/TloAjaE.jpeg
 
+---
+
+> **アートマン** @argentange_1121  
+> 借金玉さん、えりぞさんに言った訳ではないって論陣張ってるみたいやけど、俺の子供なら殺害予告の的にかけてもOKってことなのかな…。殺すと言ったのは全く否定してないし…（隠してるのは俺の名字）  
+> 午後10:41 · 2022年11月14日·Twitter for Android  
+> https://twitter.com/argentange_1121/status/1592150817712529409
+
+> **アートマン** @argentange_1121  
+> Mさんは殺意を抱く程じゃないけど俺にはリアルな殺意を持ってたの…  
+> 午後10:51 · 2022年11月14日·Twitter for Android  
+> https://twitter.com/argentange_1121/status/1592153158943670272
+
+https://i.imgur.com/pwkaDwm.jpeg
+
+https://i.imgur.com/OT1uxNN.jpeg
+
 
 # 過去の余罪
 
